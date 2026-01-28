@@ -45,7 +45,7 @@ The Memory module tests the GPU memory for hard and soft errors using HIP. It co
 The Babel module executes BabelStream (synthetic GPU benchmark based on the original STREAM benchmark for CPUs) benchmark that measures memory transfer rates (bandwidth) to and from global device memory. Various benchmark tests are implemented using GPU kernels in HIP (Heterogeneous Interface for Portability) programming language.
 
 ## Thermal Stress Test - TST module
-The Thermal Stress Test (TST) measures/monitors the GPU edge and junction temperatures under various stressful workloads. Also checks whether GPU junction temperature reaches target and trottle temperatures.
+The Thermal Stress Test (TST) measures/monitors the GPU edge and junction temperatures under various stressful workloads. Also checks whether GPU junction temperature reaches target and throttle temperatures.
 
 ## Pulse Stress Test- Pulse module
 The Pulse Stress Test creates power fluctuations by alternating between high-compute (GEMM) and idle phases. Six built-in patterns cover slow, mid, and fast square waves, short bursts, a frequency sweep, and a duty-cycle sweep. With `parallel: true` on more than one GPU, a timed host rendezvous and a GPU barrier line the current steps up. A worker that misses the rendezvous, or a GEMM that does not finish within `gpu_sync_wait`, fails that GPU and releases the others.
