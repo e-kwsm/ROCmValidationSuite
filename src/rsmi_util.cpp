@@ -52,7 +52,7 @@ amdsmi_status_t smi_pci_hdl_mapping(){
 	
 amdsmi_status_t  smi_dev_ind_get(uint64_t bdfid, amdsmi_processor_handle* pdv_hdl) {
   assert(pdv_hdl != nullptr);
-  *pdv_hdl = 0;
+  *pdv_hdl = nullptr;
   //if (smipci_to_hdl_map.empty())
   //  smi_pci_hdl_mapping();
   auto smi_mp = get_smi_pci_map();
